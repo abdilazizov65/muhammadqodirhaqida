@@ -1,1 +1,2 @@
 print("mening ismim Muhammadqodir\nyoshim 20 da \nmen fargona viloyati bogdod tumanidanman va hozirda iqtisodiyot universiteti talabasiman" )
+print("men najot talimda oqiyapman hozirda ustozlarm ozodbdek normatov va javlon akalar dars otishadi")
